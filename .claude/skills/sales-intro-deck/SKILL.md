@@ -1,11 +1,11 @@
 ---
 name: sales-intro-deck
-description: Sales intro prezentace Joober pro konkrétní firmu. Použij, když někdo řekne „udělej deck / prezku / sales intro pro <firma>“, „připrav prezentaci k <firma>“ nebo potřebuje slajd s top uchazeči z Joober adminu. Výstup je hotové PDF (11 slajdů, 16:9).
+description: Sales intro prezentace Joober pro konkrétní firmu. Použij, když někdo řekne „udělej deck / prezku / sales intro pro <firma>“, „připrav prezentaci k <firma>“ nebo potřebuje slajd s top uchazeči z Joober adminu. Výstup je hotové PDF (9 slajdů, 16:9).
 ---
 
 # Sales intro deck pro firmu
 
-Uživatel řekne firmu, ke které jde. Výsledkem je hotové PDF `Joober_x_<Firma>.pdf` s 11 slajdy. Skoro celý deck je fixní. Pro každou firmu se mění jen:
+Uživatel řekne firmu, ke které jde. Výsledkem je hotové PDF `Joober_x_<Firma>.pdf` s 9 slajdy. Skoro celý deck je fixní. Pro každou firmu se mění jen:
 
 1. **název firmy** na úvodním slajdu („Pro <právní název> · <měsíc rok>“),
 2. **slajd 7 s top uchazeči a inzeráty** firmy (generuje se z Joober adminu),
@@ -23,7 +23,7 @@ Jazyk: čeština. S uživatelem tykej. Na slajdech vůči klientovi vykání. Ni
 sales-intro-deck/
   SKILL.md
   config.json                  partneři (loga) a jejich obory, kontakty
-  deck/template.html           šablona 11 slajdů ({{COMPANY}}, {{DATE}}, {{CANDIDATES_PNG}}, {{PARTNER_TILES}})
+  deck/template.html           šablona 9 slajdů ({{COMPANY}}, {{DATE}}, {{CANDIDATES_PNG}}, {{PARTNER_TILES}})
   deck/assets/, deck/fonts/    loga, fotky, ikony, Schibsted Grotesk
   candidates-slide/            template.html + build.py pro slajd 7 (Figtree lokálně)
   scripts/build_deck.py        složí deck a vyrenderuje PDF
@@ -163,9 +163,7 @@ Datum se doplní automaticky (český měsíc a rok, např. „listopad 2026“)
 7. **Top uchazeči pro firmu (proměnný)**
 8. Technologie, kterou nikdo jiný na trhu nemá (vlastní data, vlastní modely, AI Act ready; galaxie 70 000 dovedností)
 9. Nabídka pro prvních 100 firem: 1/10 ceny (999 Kč za inzerát) na 6 měsíců
-10. Předěl: Co připravujeme dál
-11. AI headhunting (live demo, kontakty)
 
 Pokud je cílovou firmou provozovatel pracovního portálu (např. Alma Career / jobs.cz), změň headline slajdu 1 na „Pracovní portály se od 90. let skoro nezměnily. My to měníme.“ nebo se zeptej uživatele.
 
-Voiceover poznámky pro prezentujícího: na slajdu 3 mluvit o automatizaci jako o výkonu recruiterů, ne o náhradě; na slajdu 9 se před částí 2 zeptat na nabídku přímo; na slajdu 11 jen ústně zmínit, že hledáme investora.
+Voiceover poznámky pro prezentujícího: na slajdu 3 mluvit o automatizaci jako o výkonu recruiterů, ne o náhradě; na slajdu 9 (nabídka, konec decku) se zeptat na nabídku přímo.
