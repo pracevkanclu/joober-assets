@@ -5,5 +5,5 @@ Obrázky pro e-mailové šablony (Resend), načítané přes raw.githubuserconte
 | Soubor | K čemu |
 |---|---|
 | `blesk-honey.png` | Oranžový blesk v hlavičce e-mailu (zobrazit na 34 × 44 px). |
-| `foto-lubos.jpg` | Fotka Luboše do podpisu (160 × 160 px, zobrazit na 70 × 70). |
-| `foto-tomas.jpg` | Fotka Tomáše (Sales director) (160 × 160 px, zobrazit na 54 × 54). |
+| `foto-lubos.png` | Fotka Luboše do podpisu, kulatá s fialovým kroužkem a průhledným okolím (240 × 240 px, zobrazit na 70 × 70). |
+| `foto-tomas.png` | Fotka Tomáše (Sales director), kulatá s fialovým kroužkem a průhledným okolím (240 × 240 px, zobrazit na 54 × 54). |
